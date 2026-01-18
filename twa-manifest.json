@@ -1,0 +1,13 @@
+{
+  "packageId": "REPLACE_WITH_YOUR_ANDROID_PACKAGE_NAME",
+  "host": "REPLACE_WITH_YOUR_VERCEL_DOMAIN",
+  "name": "EDU TRACK",
+  "launcherName": "EDU TRACK",
+  "display": "standalone",
+  "themeColor": "#2563eb",
+  "navigationColor": "#ffffff",
+  "backgroundColor": "#ffffff",
+  "startUrl": "/",
+  "iconUrl": "https://REPLACE_WITH_YOUR_VERCEL_DOMAIN/icon.svg",
+  "maskableIconUrl": "https://REPLACE_WITH_YOUR_VERCEL_DOMAIN/icon.svg"
+}
